@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Product Inventory System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="page">
+    <h1 class="title">Product Inventory System</h1>
+
+    <section class="card form-card">
+      <div class="form-inner">
+        <input id="productName" type="text" placeholder="Product Name" />
+        <input id="productPrice" type="number" placeholder="Product Price" />
+        <select id="productCategory">
+          <option value="Electronics">Electronics</option>
+          <option value="Grocery">Grocery</option>
+        </select>
+        <input id="extraInfo" type="text" placeholder="Warranty (Electronics) / Expiry (Grocery)" />
+
+        <button id="addProduct" class="btn add">Add Product</button>
+
+        <div class="controls">
+          <button id="deleteAll" class="btn danger">Delete All</button>
+          <button id="selectDelete" class="btn warning">Select & Delete</button>
+        </div>
+
+        <button id="deleteSelected" class="btn pink">Delete Selected</button>
+      </div>
+    </section>
+
+    <section id="productList" class="cards-area"></section>
+  </main>
+
+  <!-- modal (glass) -->
+  <div id="customModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <h2 id="modalTitle">Message</h2>
+      <p id="modalMessage">This is a message.</p>
+      <div class="modal-actions">
+        <button id="closeModalBtn" class="btn">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
